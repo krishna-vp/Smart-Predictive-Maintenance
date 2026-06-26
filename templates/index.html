@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Smart Predictive Maintenance</title>
+
+</head>
+
+<body>
+
+    <h1>Smart Predictive Maintenance System</h1>
+
+    <form action="/predict" method="POST">
+
+        <label>Machine Type</label>
+
+        <select name="type">
+
+            <option value="L">L</option>
+            <option value="M">M</option>
+            <option value="H">H</option>
+
+        </select>
+
+        <br><br>
+
+        <label>Air Temperature (K)</label>
+
+        <input
+        type="text"
+        name="air_temp"
+        required>
+
+        <br><br>
+
+        <label>Process Temperature (K)</label>
+
+        <input
+        type="text"
+        name="process_temp"
+        required>
+
+        <br><br>
+
+        <label>Rotational Speed (rpm)</label>
+
+        <input
+        type="text"
+        name="rotational_speed"
+        required>
+
+        <br><br>
+
+        <label>Torque (Nm)</label>
+
+        <input
+        type="text"
+        name="torque"
+        required>
+
+        <br><br>
+
+        <label>Tool Wear (min)</label>
+
+        <input
+        type="text"
+        name="tool_wear"
+        required>
+
+        <br><br>
+
+        <button type="submit">
+
+            Predict
+
+        </button>
+
+    </form>
+
+    <br>
+
+    <h2>{{ prediction_text }}</h2>
+
+</body>
+
+</html>
